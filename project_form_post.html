@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<!-- Roll No: S3F23UBSCS031 | Name: Ghalia | Assignment 1 - Q2 GET version -->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Donate Surplus Food — Form (GET)</title>
+</head>
+<body>
+
+    <h1>Donate Surplus Food</h1>
+    <p>Fill this form to register a surplus food donation. Our coordinator will contact you.</p>
+
+    <form action="display.php" method="post">
+
+        <p>
+            <label for="donorName">Donor Name:</label><br>
+            <input type="text" id="donorName" name="donorName" required>
+        </p>
+
+        <p>
+            <label for="donorEmail">Email Address:</label><br>
+            <input type="email" id="donorEmail" name="donorEmail" required>
+        </p>
+
+        <p>
+            <label for="pickupDate">Preferred Pickup Date:</label><br>
+            <input type="date" id="pickupDate" name="pickupDate" required>
+        </p>
+
+        <p>
+            <label for="foodType">Food Category:</label><br>
+            <select id="foodType" name="foodType">
+                <option value="packaged">5. Packaged Food</option>
+                <option value="produce">4. Fresh Produce</option>
+                <option value="dairy">3. Dairy Products</option>
+                <option value="cooked">2. Cooked Meals</option>
+                <option value="bakery">1. Bakery Items</option>
+            </select>
+        </p>
+
+        <p>
+            <strong>Food Condition (select one):</strong><br>
+            <label><input type="radio" name="condition" value="fresh" required> Fresh</label>
+            <label><input type="radio" name="condition" value="nearExpiry"> Near Expiry</label>
+            <label><input type="radio" name="condition" value="packagedSealed"> Packaged &amp; Sealed</label>
+        </p>
+
+        <p>
+            <strong>Storage Available (select all that apply):</strong><br>
+            <label><input type="checkbox" name="storage[]" value="refrigerated"> Refrigerated</label>
+            <label><input type="checkbox" name="storage[]" value="frozen"> Frozen</label>
+            <label><input type="checkbox" name="storage[]" value="roomTemp"> Room Temperature</label>
+        </p>
+
+        <p>
+            <label for="notes">Additional Notes / Quantity:</label><br>
+            <textarea id="notes" name="notes" rows="4" cols="40"></textarea>
+        </p>
+
+        <input type="hidden" name="rollNumber" value="S3F23UBSCS031">
+
+        <p>
+            <input type="submit" value="Submit Donation">
+            <input type="reset" value="Reset Form">
+        </p>
+
+    </form>
+
+</body>
+</html>
